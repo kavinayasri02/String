@@ -10,3 +10,5 @@ public class ReverseString {
         System.out.print("Reversed string : " + rev);
     }
 }
+output : kavinayasri 
+    Reversed string : irsayanivak
