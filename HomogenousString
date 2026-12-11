@@ -1,0 +1,22 @@
+public static int solve(String s){
+        int n=s.length();
+        int index=0;
+        int layer=1;
+        int count=0;
+        while(index+layer<=n){
+                char first=s.charAt(index);
+                boolean same=true;
+                for(int i=index;i<index+layer;i++){
+                        if(s.charAt(i)!=first){
+                            same=false;
+                            break;
+                        }
+                      }
+                    }
+            if(same){
+                count++;
+            }
+                index+=layer;
+                layer++;
+            }
+        return count;
